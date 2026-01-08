@@ -1,0 +1,10 @@
+fn add(a, b) {
+   return a + b;
+}
+
+fn print(anything) {}
+
+fn main() {
+   a = add(25, 30.0);
+   print(a);
+}

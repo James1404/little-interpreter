@@ -1,0 +1,14 @@
+[package]
+name = "little-interpreter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+itertools = "0.14.0"
+phf = { version = "0.13.1", features = [ "macros" ] }
+strum = "0.27.2"
+strum_macros = "0.27.2"
+thiserror = "2.0.17"
+derive_more = { version = "2.0.1", features = [ "display", "from", "into", "add", "error" ] }
+clap = { version = "4.5.53", features = ["derive"] }
+walkdir = "2.5.0"
